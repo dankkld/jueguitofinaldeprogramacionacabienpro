@@ -10,14 +10,7 @@ Leyenda:
   r  Rata       (nivel 1)
   ñ  Araña      (nivel 2)
   ☠  Esqueleto  (nivel 3, y refuerzos en el nivel 4)
-  B  Jefe (Guardián Final, nivel 4)
-
-inicio y pos de enemigos usan (fila, columna), igual que el original.
-
-NOTA: se agregaron mas pociones de vida (+), objetos (!) y dinero ($)
-en los 4 niveles para que el juego sea mas facil. Las estadisticas de
-los enemigos (hp/dmg) no se modificaron.
-"""
+  B  Jefe (Guardián Final, nivel 
 
 NIVELES = {
     1: {
